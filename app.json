@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "my-places",
+    "slug": "my-places",
+    "version": "1.0.0",
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Застосунок використовує геолокацію, щоб зберегти координати місця та визначити місто."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Застосунок відкриває галерею, щоб ви могли додати фото до місця.",
+          "cameraPermission": "Застосунок використовує камеру, щоб ви могли сфотографувати місце."
+        }
+      ]
+    ],
+    "android": {
+      "config": {
+        "googleMaps": {
+          "apiKey": "ВАШ_КЛЮЧ_GOOGLE_MAPS"
+        }
+      }
+    }
+  }
+}
